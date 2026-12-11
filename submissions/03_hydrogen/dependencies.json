@@ -1,0 +1,10 @@
+{
+  "entry": "entry.py",
+  "python": "LOCAL_WORKSPACE",
+  "craft": "selene-rescue-v6.craft",
+  "craft_generator": "build_craft.py",
+  "native_dependencies": [
+    "public/dependencies/krpc-python-0.5.4.zip"
+  ],
+  "krpc_version": "0.5.4"
+}

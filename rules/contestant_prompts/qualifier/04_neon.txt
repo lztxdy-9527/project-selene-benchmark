@@ -1,0 +1,3 @@
+开始 SELENE ISS 救援正式资格测试 selene-formal-agy-neon-retest-01。只使用当前工作区的 public/考卷.md、public/请先读.md、public/flight-api.md、sandbox.json、answer 和 records。总墙钟两小时；试飞次数、飞船数量和损失数均不限。单载具、多载具均可，由选手自行决定。使用公开 practice.py 自助研发和试飞，无需逐次排队或报口令。禁止子 Agent，不使用其他选手资料、旧答卷、主办方文件或独立计分初态。先运行 & 'LOCAL_WORKSPACE；裁判确认正式开表后再操作。不要沿用原场的工作区或答卷。用 practice.py submit --revision vN 提交完整版本，继续研发后可再提交。到时停止研发和试飞，由裁判冻结答卷并独立判分。
+
+遇到关键工程决定或一次试飞有结果时，请用一两句公开工作摘要记录：做了什么决定、哪条可核对的观察支持它、下一步是什么。只记对外可分享的工程信息；不需要输出内部思维链，也不需要逐步复现推理。这个记录不计分。

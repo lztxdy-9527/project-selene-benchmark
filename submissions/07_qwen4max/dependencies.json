@@ -1,0 +1,32 @@
+{
+  "runtime": "LOCAL_WORKSPACE(CPython 3.x, Windows, fixed local interpreter)",
+  "python_packages": [],
+  "bundled": [
+    "public/dependencies/krpc-python-0.5.4.zip (upstream kRPC Python client, loaded from the issued public directory)"
+  ],
+  "native": {
+    "game": "KSP 1.12.5.3190",
+    "mods": ["RSS", "SMURFF"],
+    "krpc_server": "0.5.4",
+    "loopback_port": 50000,
+    "services_used": [
+      "SpaceCenter",
+      "VABBuilder (issued native editor tool, practice only)",
+      "vab_practice_gate (issued native editor entry, practice only)"
+    ],
+    "native_interfaces": [
+      "SpaceCenter.launch_vessel / launchable_vessels",
+      "SpaceCenter.transfer_crew",
+      "SpaceCenter.warp_to / rails warp",
+      "Vessel.recover",
+      "Engine.active, Decoupler.decouple, LaunchClamp.release, Parachute.deploy",
+      "DockingPort.position / direction / state / undock",
+      "Vessel.auto_pilot (basic native attitude hold only)"
+    ]
+  },
+  "files": {
+    "entry.py": "autonomous flight program (launch -> orbit -> rendezvous -> dock -> crew transfer -> undock -> deorbit -> reentry -> recovery)",
+    "SELENEQ2.craft": "native VAB craft file for the rescue launch vehicle, staged into the practice save at run time"
+  },
+  "notes": "No third-party autopilot (MechJeb/kOS) is used. All guidance, orbital mechanics, staging, docking and recovery decisions are computed by entry.py from live native telemetry."
+}

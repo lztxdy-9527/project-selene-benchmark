@@ -1,0 +1,11 @@
+{
+  "python": "LOCAL_WORKSPACE",
+  "ksp": "1.12.5.3190",
+  "native_mods": ["RSS", "SMURFF", "kRPC 0.5.4"],
+  "python_archive": "public/dependencies/krpc-python-0.5.4.zip",
+  "public_support": ["public/terminal.py"],
+  "configuration_env": "SELENE_SANDBOX_CONFIG",
+  "vehicle": "SELENE-Rescue-03.craft",
+  "facility": "SPH",
+  "launch_roster": []
+}

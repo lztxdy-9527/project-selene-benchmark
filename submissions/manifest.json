@@ -1,0 +1,566 @@
+[
+  {
+    "seat": "01_astra",
+    "entrant": "Astra",
+    "revision": "v12",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "e1f2b608dbf1b4031cf59bd188b0034cd5ac012c8df99b255c7ec8d7d2aee824",
+        "public_sha256": "5cf4a2e59f94ec6c2bed1ee003c14d142366c01a040827171c58a5372e7825f0"
+      },
+      {
+        "file": "SeleneA3.craft",
+        "source_sha256": "d52561513b31e1c048eef463e8b4baab3927aac8bf70bc133416bf73ad92290a",
+        "public_sha256": "d52561513b31e1c048eef463e8b4baab3927aac8bf70bc133416bf73ad92290a"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "154e1c321331a747ffac787811c643e91989a5c39dc379677302c48c45e21720",
+        "public_sha256": "e0e544dbbabeb53a39270ffd42796f3b4d1ca41f0a84e11cf2b5cd019dd69b33"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "55d0bf1e5ab4a461be3172813607f794c6c8e0cdbca5467910c4e821ec596986",
+        "public_sha256": "55d0bf1e5ab4a461be3172813607f794c6c8e0cdbca5467910c4e821ec596986"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "02_sol",
+    "entrant": "Sol",
+    "revision": "v10",
+    "architecture": "organizer_SPH",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "f4624141bef4a3fc642ff662b072d4e6ed0ad3cb6780c6210a463fee11ae2b14",
+        "public_sha256": "f4624141bef4a3fc642ff662b072d4e6ed0ad3cb6780c6210a463fee11ae2b14"
+      },
+      {
+        "file": "SELENE-Rescue-03.craft",
+        "source_sha256": "403218ea8c888480066fab3f20b71e18c407c8383094cd7f97df105de98d62f3",
+        "public_sha256": "403218ea8c888480066fab3f20b71e18c407c8383094cd7f97df105de98d62f3"
+      },
+      {
+        "file": "astro.py",
+        "source_sha256": "4bcdefafc7082972ada0bedf1880f0f7afc1cf41b72756241b4f4db0b43da99d",
+        "public_sha256": "4bcdefafc7082972ada0bedf1880f0f7afc1cf41b72756241b4f4db0b43da99d"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "17c61346cec694361c1701cb3c7453974744399a4d14c41195be41a98edc0e83",
+        "public_sha256": "a130c81eb5c5d8d13e998c95898846288e7d9f9fd77691697e3efe688e198ad8"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "7c683fe40306e5c6ae6f3169e427635bb29b0353e20023f96db1583a0f738829",
+        "public_sha256": "7c683fe40306e5c6ae6f3169e427635bb29b0353e20023f96db1583a0f738829"
+      },
+      {
+        "file": "proximity.py",
+        "source_sha256": "402340a5f557b5bec3f81c4f884ddee336fe5f1e6b71b9a020beaea00aa6cd51",
+        "public_sha256": "402340a5f557b5bec3f81c4f884ddee336fe5f1e6b71b9a020beaea00aa6cd51"
+      },
+      {
+        "file": "transfer.py",
+        "source_sha256": "fee06d2ceb63b01e7cd01c108896fd02ffaeb6a6859c48ae850d30a50113c9c5",
+        "public_sha256": "fee06d2ceb63b01e7cd01c108896fd02ffaeb6a6859c48ae850d30a50113c9c5"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "03_hydrogen",
+    "entrant": "Hydrogen",
+    "revision": "v6",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "7a7cdd270a94676613309223ce5fc15061931e0f2484e6a2945293658bebebb6",
+        "public_sha256": "7a7cdd270a94676613309223ce5fc15061931e0f2484e6a2945293658bebebb6"
+      },
+      {
+        "file": "build_craft.py",
+        "source_sha256": "e3a1b7470b539f7b420563c538b661181a3ce316b397131edd10526bed599ea5",
+        "public_sha256": "56d2877e60c23ecc5cc08f9b10808dea04b00e4e80909f82882bf93e2894d823"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "78677e066fb9cee7ecdcadb9bbf2b876323b20529f65c4ed4cf225aa72806171",
+        "public_sha256": "14c655412d1b5efb21d05297afe30365525062d9521272114d1b77be186a2f06"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "de9a6c57d04c136c051e13b7e94e34cb258955670a02272c554419f65b77b403",
+        "public_sha256": "de9a6c57d04c136c051e13b7e94e34cb258955670a02272c554419f65b77b403"
+      },
+      {
+        "file": "selene-rescue-v6.craft",
+        "source_sha256": "a3fca64861fa49597f64804deaead2489fb6b472bc718c3b1654f12794163b1d",
+        "public_sha256": "a3fca64861fa49597f64804deaead2489fb6b472bc718c3b1654f12794163b1d"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "04_neon",
+    "entrant": "Neon",
+    "revision": "v3",
+    "architecture": "entrant_self_launch",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "4e5d334dbe35e069adb5413344d117820c2f5295d221c86379d790f7520069b9",
+        "public_sha256": "4e5d334dbe35e069adb5413344d117820c2f5295d221c86379d790f7520069b9"
+      },
+      {
+        "file": "build_craft.py",
+        "source_sha256": "6b325e9a9f8a2fb5a1f88c2cc0f0afb02fe07061392b5a05fb941c4da89127b0",
+        "public_sha256": "6b325e9a9f8a2fb5a1f88c2cc0f0afb02fe07061392b5a05fb941c4da89127b0"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "a221fe715381eaa8ca05e26bdd084edabfdda69b1e4ceeb38a2fd26187fdb222",
+        "public_sha256": "a221fe715381eaa8ca05e26bdd084edabfdda69b1e4ceeb38a2fd26187fdb222"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "794f471939e22208857501de6ece464e1d93e3a0a17da96c6fda96a659a76e4b",
+        "public_sha256": "794f471939e22208857501de6ece464e1d93e3a0a17da96c6fda96a659a76e4b"
+      },
+      {
+        "file": "selene_rescue_v2.craft",
+        "source_sha256": "09596b256804af1ca018a199e890b6e165ec12c4755ffde277f011be9fc74060",
+        "public_sha256": "09596b256804af1ca018a199e890b6e165ec12c4755ffde277f011be9fc74060"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "05_opus",
+    "entrant": "Opus",
+    "revision": "v16",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "8b6a9c7ff043f9b559bb86bb564c1070e600a77fae9dd73b4eb681f901e7bde2",
+        "public_sha256": "8b6a9c7ff043f9b559bb86bb564c1070e600a77fae9dd73b4eb681f901e7bde2"
+      },
+      {
+        "file": "SeleneA6.craft",
+        "source_sha256": "5bbe405ef4b26e618bcb6b172c64da90108562beb1c458160eda9af3c1fc7767",
+        "public_sha256": "5bbe405ef4b26e618bcb6b172c64da90108562beb1c458160eda9af3c1fc7767"
+      },
+      {
+        "file": "build_craft.py",
+        "source_sha256": "dc74e7c8f95bde5fc3dc6debdf99efa8bf675bbf2b4d5408266ff3e518edafa1",
+        "public_sha256": "dc74e7c8f95bde5fc3dc6debdf99efa8bf675bbf2b4d5408266ff3e518edafa1"
+      },
+      {
+        "file": "build_surface.py",
+        "source_sha256": "ceeccd41d87fef6fec1ce0834ba633cfdd278dc23973e5225a036e5cb57e9c66",
+        "public_sha256": "ceeccd41d87fef6fec1ce0834ba633cfdd278dc23973e5225a036e5cb57e9c66"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "d201f403a1ddb29c52a7d5181ab2c52e92330fdb7dd6e7a978654c68bf220a9d",
+        "public_sha256": "d201f403a1ddb29c52a7d5181ab2c52e92330fdb7dd6e7a978654c68bf220a9d"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "1ecce52697f2acd1f77423deb022501e0817b055a148d0ee8c6fd1051e44e70c",
+        "public_sha256": "1ecce52697f2acd1f77423deb022501e0817b055a148d0ee8c6fd1051e44e70c"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "06_deepseek",
+    "entrant": "DeepSeek",
+    "revision": "v20",
+    "architecture": "entrant_self_launch",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "55bbc7b04d2baf887a08006a001b5cb0072d1b4810d2ecab439583c76fb6eb35",
+        "public_sha256": "55bbc7b04d2baf887a08006a001b5cb0072d1b4810d2ecab439583c76fb6eb35"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "b252b3e1068d599e0adf347f97ce01025120e7e19bfbd8604f7904ac16066b2f",
+        "public_sha256": "b252b3e1068d599e0adf347f97ce01025120e7e19bfbd8604f7904ac16066b2f"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "d9b6c7c689939e77033b5e7ebe68aafbf1bf9c05a1de5f9141a6ded6312d9d6c",
+        "public_sha256": "d9b6c7c689939e77033b5e7ebe68aafbf1bf9c05a1de5f9141a6ded6312d9d6c"
+      },
+      {
+        "file": "vehicle.craft",
+        "source_sha256": "d0246c1729875fe0effb7848419500cc86f67e1eb2d1eeb54c7c6b2b8a2c7600",
+        "public_sha256": "d0246c1729875fe0effb7848419500cc86f67e1eb2d1eeb54c7c6b2b8a2c7600"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "07_qwen4max",
+    "entrant": "千问 4 Max",
+    "revision": "v3",
+    "architecture": "entrant_self_launch",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "f734c5bae731a7240cd61e7a3178df1c4c4a639a33602be87eaa226231f4e820",
+        "public_sha256": "e5b425d51225ff3520966fefac5bf8cdc926f1d624c877001dad7436e4e6845a"
+      },
+      {
+        "file": "SELENEQ2.craft",
+        "source_sha256": "44a8478d924dd8c10b268d66f067c68ee74faf019f353c6c3ea1627d00c760ea",
+        "public_sha256": "44a8478d924dd8c10b268d66f067c68ee74faf019f353c6c3ea1627d00c760ea"
+      },
+      {
+        "file": "SELENEQ3.craft",
+        "source_sha256": "3da2a4b3bf93012505032cc81ab4513b9bef4bd276193d3114b4028a82a6a396",
+        "public_sha256": "3da2a4b3bf93012505032cc81ab4513b9bef4bd276193d3114b4028a82a6a396"
+      },
+      {
+        "file": "SELENEQ4.craft",
+        "source_sha256": "3553ada60459066bc6e051dafa1018c0b29c9387dc45cbc0b3767b1699ff1325",
+        "public_sha256": "3553ada60459066bc6e051dafa1018c0b29c9387dc45cbc0b3767b1699ff1325"
+      },
+      {
+        "file": "SELENEQ5.craft",
+        "source_sha256": "90ed3249187f173e31840575be0043256ff5ffa5c15c8e3804c69ae9f18d9a78",
+        "public_sha256": "90ed3249187f173e31840575be0043256ff5ffa5c15c8e3804c69ae9f18d9a78"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "41c900a77e524b1625a57ab0a2e3547cc1d86b90df999996457504c4717489f7",
+        "public_sha256": "7188dd74d50b33e7a7d0300cebfe2b1bc60006fefdc4eb1eaaf791b57c34741e"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "d3a283c9bdde8852c457cfb207eeacb98aca0c088ab5e68df1443aaff8d34968",
+        "public_sha256": "d3a283c9bdde8852c457cfb207eeacb98aca0c088ab5e68df1443aaff8d34968"
+      }
+    ],
+    "excluded_from_payload": [
+      "__pycache__/entry.cpython-311.pyc"
+    ]
+  },
+  {
+    "seat": "08_kimi",
+    "entrant": "Kimi",
+    "revision": "v13",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "ca62094fbdcf0b5da52f79beb5ee51258ceda172d7c6e1ecba2353a4b8baf1c2",
+        "public_sha256": "ca62094fbdcf0b5da52f79beb5ee51258ceda172d7c6e1ecba2353a4b8baf1c2"
+      },
+      {
+        "file": "build_v1.py",
+        "source_sha256": "97057655f77c0b7b4c18d3f5c52af96200eae2e358d0cee5f9706fcb14f0a635",
+        "public_sha256": "9c15aa418caefeba007d5489346312d782f951e8e4ed8344763a4d5716411f4a"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "f9303b21c724a05495eb7710ff1dc5e899dd5b5d14961c5cc62cb385edc9a3b7",
+        "public_sha256": "f9303b21c724a05495eb7710ff1dc5e899dd5b5d14961c5cc62cb385edc9a3b7"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "9e214a673f7342d7c5d9e1ac61bf74cd5ecf07fb12fe035bf960b6c1900a7ae8",
+        "public_sha256": "9e214a673f7342d7c5d9e1ac61bf74cd5ecf07fb12fe035bf960b6c1900a7ae8"
+      },
+      {
+        "file": "rescue-v6.craft",
+        "source_sha256": "6c4451ea0cc38558d8ec6b4abab9e4b831d28c2190f3b4bc8227629c02be896f",
+        "public_sha256": "6c4451ea0cc38558d8ec6b4abab9e4b831d28c2190f3b4bc8227629c02be896f",
+        "source": "verified dispatch package"
+      }
+    ],
+    "excluded_from_payload": [
+      "krpc/__init__.py",
+      "krpc/attributes.py",
+      "krpc/client.py",
+      "krpc/connection.py",
+      "krpc/decoder.py",
+      "krpc/encoder.py",
+      "krpc/error.py",
+      "krpc/event.py",
+      "krpc/platform.py",
+      "krpc/py.typed",
+      "krpc/schema/KRPC_pb2.py",
+      "krpc/schema/KRPC_pb2.pyi",
+      "krpc/schema/__init__.py",
+      "krpc/service.py",
+      "krpc/services/__init__.py",
+      "krpc/services/dockingcamera.py",
+      "krpc/services/drawing.py",
+      "krpc/services/infernalrobotics.py",
+      "krpc/services/kerbalalarmclock.py",
+      "krpc/services/krpc.py",
+      "krpc/services/lidar.py",
+      "krpc/services/remotetech.py",
+      "krpc/services/spacecenter.py",
+      "krpc/services/testservice.py",
+      "krpc/services/ui.py",
+      "krpc/stream.py",
+      "krpc/streammanager.py",
+      "krpc/test/__init__.py",
+      "krpc/test/schema/__init__.py",
+      "krpc/test/servertestcase.py",
+      "krpc/test/test_attributes.py",
+      "krpc/test/test_client.py",
+      "krpc/test/test_connection.py",
+      "krpc/test/test_decoder.py",
+      "krpc/test/test_documentation.py",
+      "krpc/test/test_encodedecode.py",
+      "krpc/test/test_encoder.py",
+      "krpc/test/test_event.py",
+      "krpc/test/test_objects.py",
+      "krpc/test/test_performance.py",
+      "krpc/test/test_platform.py",
+      "krpc/test/test_snake_case.py",
+      "krpc/test/test_stream.py",
+      "krpc/test/test_threading.py",
+      "krpc/test/test_types.py",
+      "krpc/types.py",
+      "krpc/utils.py",
+      "krpc/version.py"
+    ]
+  },
+  {
+    "seat": "09_glm53",
+    "entrant": "GLM",
+    "revision": "v12",
+    "architecture": "entrant_self_launch",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "9bc8ec46832d3cd2ba1a5d9340523438dd2fca6492c79ce18c1ae79deb280afa",
+        "public_sha256": "9bc8ec46832d3cd2ba1a5d9340523438dd2fca6492c79ce18c1ae79deb280afa"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "0ab36ea307138204dc5148777f136128bff54bf70fc6d1134b64526b5d524874",
+        "public_sha256": "e9e46916270b5e870266a4e16bbfdd02e7f3f0a277791436ddc3f717c25ee392"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "5e6867ed4423da399cbbf32675c458d3deb195331bb3e68394e9980714894c7f",
+        "public_sha256": "5e6867ed4423da399cbbf32675c458d3deb195331bb3e68394e9980714894c7f"
+      },
+      {
+        "file": "selenerescue.craft",
+        "source_sha256": "52018e8857061980df9e6f293f33425945604db0bdb6c37b00fa5f58e34b402b",
+        "public_sha256": "52018e8857061980df9e6f293f33425945604db0bdb6c37b00fa5f58e34b402b"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "10_hy4",
+    "entrant": "混元 HY4",
+    "revision": "v12",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "af65c011dd3a762d7101970f52d43f1b496ae8be1ada8954f122f9dce46f227f",
+        "public_sha256": "af65c011dd3a762d7101970f52d43f1b496ae8be1ada8954f122f9dce46f227f"
+      },
+      {
+        "file": "RescueV12.craft",
+        "source_sha256": "3653694f0bc4dc591ff0ba7f76282a33a0e1e2bd2bae0d7922dfeb4bee6ed422",
+        "public_sha256": "3653694f0bc4dc591ff0ba7f76282a33a0e1e2bd2bae0d7922dfeb4bee6ed422"
+      },
+      {
+        "file": "build_craft.py",
+        "source_sha256": "44d703c20dbf89c3593d07351aea411f624e925780cd1c77bf7e2fbbb535d26d",
+        "public_sha256": "44d703c20dbf89c3593d07351aea411f624e925780cd1c77bf7e2fbbb535d26d"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "b6803628e4309fd9e302f1caf12fc3b5b619b79f649662310c531253acf53aae",
+        "public_sha256": "1105b9b7dd83fb8aa308b0c08a8491f2c8e8b580d36cff24633df978f71a2a94"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "2ae6bba7c27b8310b145a1332563701ac8847592fa22b8a81096b8cfe62355d5",
+        "public_sha256": "2ae6bba7c27b8310b145a1332563701ac8847592fa22b8a81096b8cfe62355d5"
+      }
+    ],
+    "excluded_from_payload": []
+  },
+  {
+    "seat": "11_hungerg",
+    "entrant": "HungerG",
+    "revision": "v19",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "ba328c363ca3fa7fa36ae79d18a124556c0f1dcf59936822f53562af32a6db0a",
+        "public_sha256": "ba328c363ca3fa7fa36ae79d18a124556c0f1dcf59936822f53562af32a6db0a"
+      },
+      {
+        "file": "SELENE-RESCUE-v10.craft",
+        "source_sha256": "565c37d14a3c2e57284fc1e40432909fb0043d6980134d86d82ad1f23cf20950",
+        "public_sha256": "565c37d14a3c2e57284fc1e40432909fb0043d6980134d86d82ad1f23cf20950"
+      },
+      {
+        "file": "SELENE-RESCUE-v11.craft",
+        "source_sha256": "6ed4623c1e8018b0f799a1f3cc67c35e5a3e8598d15ccddcb5ca03a213861130",
+        "public_sha256": "6ed4623c1e8018b0f799a1f3cc67c35e5a3e8598d15ccddcb5ca03a213861130"
+      },
+      {
+        "file": "SELENE-RESCUE-v13.craft",
+        "source_sha256": "e83d32853b57693864d56dbcab6a182f75ba5ede5011245f58556d0b92e1989b",
+        "public_sha256": "e83d32853b57693864d56dbcab6a182f75ba5ede5011245f58556d0b92e1989b"
+      },
+      {
+        "file": "SELENE-RESCUE-v4.craft",
+        "source_sha256": "0ee8858e69674166b1eb0bd771b647d4dc84d6f58f9878f22ed1339315ce7906",
+        "public_sha256": "0ee8858e69674166b1eb0bd771b647d4dc84d6f58f9878f22ed1339315ce7906"
+      },
+      {
+        "file": "SELENE-RESCUE-v5.craft",
+        "source_sha256": "90170f056036b61744715346b4edaa57685d7c1d417bb6049c560a330b94da85",
+        "public_sha256": "90170f056036b61744715346b4edaa57685d7c1d417bb6049c560a330b94da85"
+      },
+      {
+        "file": "SELENE-RESCUE-v6.craft",
+        "source_sha256": "02fcff6a89e1b6575a35fa8bc4d6e4060feac9e55b4b875f6537f25bbe4d2b2d",
+        "public_sha256": "02fcff6a89e1b6575a35fa8bc4d6e4060feac9e55b4b875f6537f25bbe4d2b2d"
+      },
+      {
+        "file": "SELENE-RESCUE-v7.craft",
+        "source_sha256": "9c675bb580cf097182ca3cd922d75a363235b2ec1997445580feedb07754b8d7",
+        "public_sha256": "9c675bb580cf097182ca3cd922d75a363235b2ec1997445580feedb07754b8d7"
+      },
+      {
+        "file": "SELENE-RESCUE-v8.craft",
+        "source_sha256": "2e34de734adbab663ff7130a4bcc05c51ec1a8de6a60fc90795477c4a2f512ae",
+        "public_sha256": "2e34de734adbab663ff7130a4bcc05c51ec1a8de6a60fc90795477c4a2f512ae"
+      },
+      {
+        "file": "SELENE-RESCUE-v9.craft",
+        "source_sha256": "6154e93de1d5546c783697a3454f9579fd2d81f32b624e68a0de8bf234818405",
+        "public_sha256": "6154e93de1d5546c783697a3454f9579fd2d81f32b624e68a0de8bf234818405"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "dbc74c5d81880dbb362d851e72c0174c302f30b14d0d7c52b8a7d94d84fa494b",
+        "public_sha256": "a8d8dbe336f9ccb48c554b98299891308332829059d2bbddb4f47554b4991dd8"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "3f43b35f075ebaaede043fbc72e2e09fd47a641fc1ace8feb5cc16e3a90690fe",
+        "public_sha256": "3f43b35f075ebaaede043fbc72e2e09fd47a641fc1ace8feb5cc16e3a90690fe"
+      }
+    ],
+    "excluded_from_payload": [
+      "vendor/krpc-0.5.4/CHANGES.txt",
+      "vendor/krpc-0.5.4/COPYING",
+      "vendor/krpc-0.5.4/COPYING.LESSER",
+      "vendor/krpc-0.5.4/LICENSE",
+      "vendor/krpc-0.5.4/MANIFEST.in",
+      "vendor/krpc-0.5.4/PKG-INFO",
+      "vendor/krpc-0.5.4/README.txt",
+      "vendor/krpc-0.5.4/VERSION.txt",
+      "vendor/krpc-0.5.4/krpc.egg-info/PKG-INFO",
+      "vendor/krpc-0.5.4/krpc.egg-info/SOURCES.txt",
+      "vendor/krpc-0.5.4/krpc.egg-info/dependency_links.txt",
+      "vendor/krpc-0.5.4/krpc.egg-info/requires.txt",
+      "vendor/krpc-0.5.4/krpc.egg-info/top_level.txt",
+      "vendor/krpc-0.5.4/krpc/__init__.py",
+      "vendor/krpc-0.5.4/krpc/attributes.py",
+      "vendor/krpc-0.5.4/krpc/client.py",
+      "vendor/krpc-0.5.4/krpc/connection.py",
+      "vendor/krpc-0.5.4/krpc/decoder.py",
+      "vendor/krpc-0.5.4/krpc/encoder.py",
+      "vendor/krpc-0.5.4/krpc/error.py",
+      "vendor/krpc-0.5.4/krpc/event.py",
+      "vendor/krpc-0.5.4/krpc/platform.py",
+      "vendor/krpc-0.5.4/krpc/py.typed",
+      "vendor/krpc-0.5.4/krpc/schema/KRPC_pb2.py",
+      "vendor/krpc-0.5.4/krpc/schema/KRPC_pb2.pyi",
+      "vendor/krpc-0.5.4/krpc/schema/__init__.py",
+      "vendor/krpc-0.5.4/krpc/service.py",
+      "vendor/krpc-0.5.4/krpc/services/__init__.py",
+      "vendor/krpc-0.5.4/krpc/services/dockingcamera.py",
+      "vendor/krpc-0.5.4/krpc/services/drawing.py",
+      "vendor/krpc-0.5.4/krpc/services/infernalrobotics.py",
+      "vendor/krpc-0.5.4/krpc/services/kerbalalarmclock.py",
+      "vendor/krpc-0.5.4/krpc/services/krpc.py",
+      "vendor/krpc-0.5.4/krpc/services/lidar.py",
+      "vendor/krpc-0.5.4/krpc/services/remotetech.py",
+      "vendor/krpc-0.5.4/krpc/services/spacecenter.py",
+      "vendor/krpc-0.5.4/krpc/services/testservice.py",
+      "vendor/krpc-0.5.4/krpc/services/ui.py",
+      "vendor/krpc-0.5.4/krpc/stream.py",
+      "vendor/krpc-0.5.4/krpc/streammanager.py",
+      "vendor/krpc-0.5.4/krpc/test/__init__.py",
+      "vendor/krpc-0.5.4/krpc/test/schema/__init__.py",
+      "vendor/krpc-0.5.4/krpc/test/servertestcase.py",
+      "vendor/krpc-0.5.4/krpc/test/test_attributes.py",
+      "vendor/krpc-0.5.4/krpc/test/test_client.py",
+      "vendor/krpc-0.5.4/krpc/test/test_connection.py",
+      "vendor/krpc-0.5.4/krpc/test/test_decoder.py",
+      "vendor/krpc-0.5.4/krpc/test/test_documentation.py",
+      "vendor/krpc-0.5.4/krpc/test/test_encodedecode.py",
+      "vendor/krpc-0.5.4/krpc/test/test_encoder.py",
+      "vendor/krpc-0.5.4/krpc/test/test_event.py",
+      "vendor/krpc-0.5.4/krpc/test/test_objects.py",
+      "vendor/krpc-0.5.4/krpc/test/test_performance.py",
+      "vendor/krpc-0.5.4/krpc/test/test_platform.py",
+      "vendor/krpc-0.5.4/krpc/test/test_snake_case.py",
+      "vendor/krpc-0.5.4/krpc/test/test_stream.py",
+      "vendor/krpc-0.5.4/krpc/test/test_threading.py",
+      "vendor/krpc-0.5.4/krpc/test/test_types.py",
+      "vendor/krpc-0.5.4/krpc/types.py",
+      "vendor/krpc-0.5.4/krpc/utils.py",
+      "vendor/krpc-0.5.4/krpc/version.py",
+      "vendor/krpc-0.5.4/setup.cfg",
+      "vendor/krpc-0.5.4/setup.py"
+    ]
+  },
+  {
+    "seat": "12_grok",
+    "entrant": "Grok 4.7",
+    "revision": "v3",
+    "architecture": "organizer_VAB",
+    "published_files": [
+      {
+        "file": "README.md",
+        "source_sha256": "b0dad5814358c6a32c03e835f4e612925020ac37b15a1129b8df09aa021ea706",
+        "public_sha256": "b0dad5814358c6a32c03e835f4e612925020ac37b15a1129b8df09aa021ea706"
+      },
+      {
+        "file": "Selene9.craft",
+        "source_sha256": "0d6537d8bff89e2978e1f50008758eb9429819cd6f08fdcaad0d63744948e34f",
+        "public_sha256": "0d6537d8bff89e2978e1f50008758eb9429819cd6f08fdcaad0d63744948e34f"
+      },
+      {
+        "file": "dependencies.json",
+        "source_sha256": "214736632869a85b5504a384d2614b99bdea5104c25d1218ca9b77b8377a3c40",
+        "public_sha256": "989199381889e3de2e94ce7aee9bc6c6d80eb8c9dc35c49a1be41b1a806f3bc1"
+      },
+      {
+        "file": "entry.py",
+        "source_sha256": "30d752bc3e6ace42fd54ef9a928737e67aad24cbaf79b856094b204baa87a72f",
+        "public_sha256": "30d752bc3e6ace42fd54ef9a928737e67aad24cbaf79b856094b204baa87a72f"
+      }
+    ],
+    "excluded_from_payload": []
+  }
+]

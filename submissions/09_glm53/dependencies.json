@@ -1,0 +1,23 @@
+{
+  "entry_point": "entry.py",
+  "python": {
+    "executable": "LOCAL_WORKSPACE",
+    "flags": ["-I", "-B", "-X", "utf8"]
+  },
+  "native_dependencies": {
+    "krpc_python_client": {
+      "version": "0.5.4",
+      "source": "public/dependencies/krpc-python-0.5.4.zip (bundled, unmodified upstream)"
+    },
+    "krpc_server": {"version": "0.5.4", "services": ["KRPC", "SpaceCenter"]},
+    "game": "KSP 1.12.5.3190 with RSS/SMURFF"
+  },
+  "environment": {
+    "SELENE_SANDBOX_CONFIG": "sandbox.json path with directory/marker/port",
+    "SELENE_RUNTIME_MODE": "native_practice (informational)"
+  },
+  "runtime_files": {
+    "entry.py": "fully autonomous mission controller",
+    "selenerescue.craft": "native VAB-saved craft, renamed per flight by entry.py"
+  }
+}

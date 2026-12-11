@@ -1,0 +1,3634 @@
+{
+  "decisions": [
+    "S-97",
+    "S-98"
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "seat": "Astra",
+      "trial": 2,
+      "total": 107.1330952123,
+      "main": 100.0,
+      "extra_crew": 3,
+      "dry_mass_bonus": 4.1330952123,
+      "minimum_mission_completed": true,
+      "lunar_projection_efficiency": "0.006472389514868741089144717428",
+      "highest_milestone": "recovery",
+      "highest_milestone_ut": 1671598.7656395885,
+      "elapsed_ut": 923648.2856395799,
+      "outcome": "3 人登月往返。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792615.0293102406
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 793083.509310677
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1159256.8222781525
+        },
+        "lunar_orbit": {
+          "points": 15,
+          "ut": 1221190.9378934777
+        },
+        "soft_landing": {
+          "points": 25,
+          "ut": 1224963.6701599571
+        },
+        "lunar_ascent": {
+          "points": 10,
+          "ut": 1225261.7501602347
+        },
+        "earth_entry": {
+          "points": 5,
+          "ut": 1670919.0456389554
+        },
+        "recovery": {
+          "points": 15.0,
+          "ut": 1671598.7656395885
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "seat": "Opus",
+      "trial": 3,
+      "total": 71.5902679187,
+      "main": 70,
+      "extra_crew": 0,
+      "dry_mass_bonus": 1.5902679187,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": "0.006941533556980927980422935257",
+      "highest_milestone": "soft_landing",
+      "highest_milestone_ut": 1203467.7984206881,
+      "elapsed_ut": 455505.0384206681,
+      "outcome": "两人软着陆，留在月面。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747974.6400000311
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 749694.6673625017
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1133733.1407317366
+        },
+        "lunar_orbit": {
+          "points": 15,
+          "ut": 1199806.4784172783
+        },
+        "soft_landing": {
+          "points": 25,
+          "ut": 1203467.7984206881
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "lunar_ascent",
+        "metric": "distance_to_50km_corridor_m",
+        "direction": "lower",
+        "value": null
+      }
+    },
+    {
+      "rank": 3,
+      "seat": "Hydrogen",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792713.1688397399,
+      "elapsed_ut": 44743.46883971337,
+      "outcome": "升至约 201 公里，随后再入撞海。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792713.1688397399
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -4753054.76198314
+      }
+    },
+    {
+      "rank": 4,
+      "seat": "Neon",
+      "trial": 3,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792613.2704538313,
+      "elapsed_ut": 44643.970453805174,
+      "outcome": "发射台上解体，运镜失去目标。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792613.2704538313
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6361946.831756822
+      }
+    },
+    {
+      "rank": 5,
+      "seat": "Sol",
+      "trial": 3,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792805.8259628639,
+      "elapsed_ut": 44839.185962840216,
+      "outcome": "离台阶段一级贮箱爆炸。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792805.8259628639
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362035.01285931
+      }
+    },
+    {
+      "rank": 6,
+      "seat": "Kimi",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 747986.5200000422,
+      "elapsed_ut": 23.380000021774322,
+      "outcome": "离台后低空失稳坠毁。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747986.5200000422
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362517.995197125
+      }
+    }
+  ],
+  "valid_runs": [
+    {
+      "seat": "Astra",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792615.4096567297,
+      "elapsed_ut": 44664.88965672103,
+      "outcome": "离台后升至约 96 公里，未能入轨，随后落回。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792615.4096567297
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6148886.497348244
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792615.2496567295,
+          "utc": "2026-12-03T10:40:10.291756Z",
+          "video_pts_s": 47.631736,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792615.4096567297,
+          "utc": "2026-12-03T10:40:10.432104Z",
+          "video_pts_s": 47.772085,
+          "seq": 89
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792615.4096567297,
+          "utc": "2026-12-03T10:40:10.432104Z",
+          "video_pts_s": 47.772085,
+          "seq": 89
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-03T10:49:02.416903Z",
+          "video_pts_s": null,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Astra",
+      "trial": 2,
+      "total": 107.1330952123,
+      "main": 100.0,
+      "extra_crew": 3,
+      "dry_mass_bonus": 4.1330952123,
+      "minimum_mission_completed": true,
+      "lunar_projection_efficiency": "0.006472389514868741089144717428",
+      "highest_milestone": "recovery",
+      "highest_milestone_ut": 1671598.7656395885,
+      "elapsed_ut": 923648.2856395799,
+      "outcome": "3 人登月往返。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792615.0293102406
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 793083.509310677
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1159256.8222781525
+        },
+        "lunar_orbit": {
+          "points": 15,
+          "ut": 1221190.9378934777
+        },
+        "soft_landing": {
+          "points": 25,
+          "ut": 1224963.6701599571
+        },
+        "lunar_ascent": {
+          "points": 10,
+          "ut": 1225261.7501602347
+        },
+        "earth_entry": {
+          "points": 5,
+          "ut": 1670919.0456389554
+        },
+        "recovery": {
+          "points": 15.0,
+          "ut": 1671598.7656395885
+        }
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792614.9893102406,
+          "utc": "2026-12-03T11:11:05.362190Z",
+          "video_pts_s": 47.547698,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792615.0293102406,
+          "utc": "2026-12-03T11:11:05.396524Z",
+          "video_pts_s": 47.582032,
+          "seq": 88
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792615.0293102406,
+          "utc": "2026-12-03T11:11:05.396524Z",
+          "video_pts_s": 47.582032,
+          "seq": 88
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792794.2093104075,
+          "utc": "2026-12-03T11:14:04.583426Z",
+          "video_pts_s": 226.769171,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792903.9693105097,
+          "utc": "2026-12-03T11:15:54.335477Z",
+          "video_pts_s": 336.533021,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 793018.3293106162,
+          "utc": "2026-12-03T11:17:48.695046Z",
+          "video_pts_s": 450.888524,
+          "seq": null
+        },
+        {
+          "event": "earth_orbit",
+          "label": "地球入轨",
+          "game_ut": 793083.509310677,
+          "utc": "2026-12-03T11:18:53.874548Z",
+          "video_pts_s": 516.067032,
+          "seq": 1064
+        },
+        {
+          "event": "lunar_soi",
+          "label": "进入月球影响范围",
+          "game_ut": 1159256.8222781525,
+          "utc": "2026-12-03T11:44:24.603686Z",
+          "video_pts_s": 2046.801032,
+          "seq": 4253
+        },
+        {
+          "event": "lunar_orbit",
+          "label": "环月",
+          "game_ut": 1221190.9378934777,
+          "utc": "2026-12-03T11:47:11.633652Z",
+          "video_pts_s": 2213.832032,
+          "seq": 4601
+        },
+        {
+          "event": "lunar_descent",
+          "label": "开始下降（运镜阶段）",
+          "game_ut": 1224229.2901592732,
+          "utc": "2026-12-03T11:50:43.071373Z",
+          "video_pts_s": 2425.264747,
+          "seq": null
+        },
+        {
+          "event": "soft_landing",
+          "label": "软着陆计分样本",
+          "game_ut": 1224963.6701599571,
+          "utc": "2026-12-03T12:02:57.718007Z",
+          "video_pts_s": 3159.911032,
+          "seq": 6572
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1224964.610159958,
+          "utc": "2026-12-03T12:02:58.675762Z",
+          "video_pts_s": 3160.86243,
+          "seq": null
+        },
+        {
+          "event": "lunar_ascent",
+          "label": "月面起飞计分样本",
+          "game_ut": 1225261.7501602347,
+          "utc": "2026-12-03T12:07:55.797037Z",
+          "video_pts_s": 3457.989032,
+          "seq": 7193
+        },
+        {
+          "event": "earth_entry",
+          "label": "地球再入",
+          "game_ut": 1670919.0456389554,
+          "utc": "2026-12-03T12:15:44.132306Z",
+          "video_pts_s": 3926.332032,
+          "seq": 8168
+        },
+        {
+          "event": "earth_touchdown",
+          "label": "地球接地",
+          "game_ut": 1671490.905639488,
+          "utc": "2026-12-03T12:25:16.179297Z",
+          "video_pts_s": 4498.379586,
+          "seq": null
+        },
+        {
+          "event": "recovery",
+          "label": "地球回收",
+          "game_ut": 1671598.7656395885,
+          "utc": "2026-12-03T12:27:07.327506Z",
+          "video_pts_s": 4609.520032,
+          "seq": 9588
+        },
+        {
+          "event": "scene_change",
+          "label": "回收后切航天中心",
+          "game_ut": 1671598.7656395885,
+          "utc": "2026-12-03T12:27:07.327506Z",
+          "video_pts_s": 4609.520032,
+          "seq": 9588
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-03T12:27:21.942600Z",
+          "video_pts_s": null,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Astra",
+      "trial": 3,
+      "total": 107.1330952123,
+      "main": 100.0,
+      "extra_crew": 3,
+      "dry_mass_bonus": 4.1330952123,
+      "minimum_mission_completed": true,
+      "lunar_projection_efficiency": "0.006464932537292654833463975510",
+      "highest_milestone": "recovery",
+      "highest_milestone_ut": 1666615.6866507884,
+      "elapsed_ut": 918652.0266507675,
+      "outcome": "3 人登月往返，此场画面可用于正片。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792628.7964200098
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 793101.6364204502
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1153706.741121321
+        },
+        "lunar_orbit": {
+          "points": 15,
+          "ut": 1215535.6465120362
+        },
+        "soft_landing": {
+          "points": 25,
+          "ut": 1219503.8005365091
+        },
+        "lunar_ascent": {
+          "points": 10,
+          "ut": 1219789.8805367756
+        },
+        "earth_entry": {
+          "points": 5,
+          "ut": 1666044.4266502564
+        },
+        "recovery": {
+          "points": 15.0,
+          "ut": 1666615.6866507884
+        }
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792628.1164200092,
+          "utc": "2026-12-03T19:21:31.176754Z",
+          "video_pts_s": 51.609822,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792628.7964200098,
+          "utc": "2026-12-03T19:21:31.849154Z",
+          "video_pts_s": 52.247555,
+          "seq": 100
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792628.7964200098,
+          "utc": "2026-12-03T19:21:31.849154Z",
+          "video_pts_s": 52.247555,
+          "seq": 100
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792804.7364201737,
+          "utc": "2026-12-03T19:24:28.290028Z",
+          "video_pts_s": 228.722792,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792808.1764201769,
+          "utc": "2026-12-03T19:24:31.688486Z",
+          "video_pts_s": 232.121266,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792914.596420276,
+          "utc": "2026-12-03T19:26:18.155160Z",
+          "video_pts_s": 338.588247,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792918.0364202792,
+          "utc": "2026-12-03T19:26:21.568121Z",
+          "video_pts_s": 342.001138,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 793028.9764203825,
+          "utc": "2026-12-03T19:28:12.543825Z",
+          "video_pts_s": 452.976756,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 793032.4164203857,
+          "utc": "2026-12-03T19:28:15.944183Z",
+          "video_pts_s": 456.376997,
+          "seq": null
+        },
+        {
+          "event": "earth_orbit",
+          "label": "地球入轨",
+          "game_ut": 793101.6364204502,
+          "utc": "2026-12-03T19:29:25.168471Z",
+          "video_pts_s": 525.575555,
+          "seq": 1086
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 795770.7985640992,
+          "utc": "2026-12-03T19:31:28.130806Z",
+          "video_pts_s": 648.563778,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 800572.1544064977,
+          "utc": "2026-12-03T19:33:54.351135Z",
+          "video_pts_s": 794.783782,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 808562.6624633183,
+          "utc": "2026-12-03T19:37:34.820869Z",
+          "video_pts_s": 1015.253424,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 819033.6957642704,
+          "utc": "2026-12-03T19:41:07.223927Z",
+          "video_pts_s": 1227.656919,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 833977.6142068146,
+          "utc": "2026-12-03T19:44:26.408322Z",
+          "video_pts_s": 1426.841376,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 858763.1725761115,
+          "utc": "2026-12-03T19:47:41.314244Z",
+          "video_pts_s": 1621.747464,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 919572.6077032222,
+          "utc": "2026-12-03T19:51:01.055848Z",
+          "video_pts_s": 1821.489054,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925118.2088361669,
+          "utc": "2026-12-03T19:53:47.537853Z",
+          "video_pts_s": 1987.970627,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925118.5288361672,
+          "utc": "2026-12-03T19:53:47.807211Z",
+          "video_pts_s": 1988.239932,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925119.0288361677,
+          "utc": "2026-12-03T19:53:48.309922Z",
+          "video_pts_s": 1988.742576,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925119.3288361679,
+          "utc": "2026-12-03T19:53:48.612875Z",
+          "video_pts_s": 1989.045463,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925119.8488361684,
+          "utc": "2026-12-03T19:53:49.134279Z",
+          "video_pts_s": 1989.567705,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925120.3288361689,
+          "utc": "2026-12-03T19:53:49.606064Z",
+          "video_pts_s": 1990.038709,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925120.6488361692,
+          "utc": "2026-12-03T19:53:49.927029Z",
+          "video_pts_s": 1990.35996,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925121.1488361696,
+          "utc": "2026-12-03T19:53:50.430799Z",
+          "video_pts_s": 1990.863794,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925121.6488361701,
+          "utc": "2026-12-03T19:53:50.931080Z",
+          "video_pts_s": 1991.364038,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925121.9688361704,
+          "utc": "2026-12-03T19:53:51.266127Z",
+          "video_pts_s": 1991.698895,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925122.4688361709,
+          "utc": "2026-12-03T19:53:51.763773Z",
+          "video_pts_s": 1992.196726,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 925122.9688361713,
+          "utc": "2026-12-03T19:53:52.289150Z",
+          "video_pts_s": 1992.72206,
+          "seq": null
+        },
+        {
+          "event": "lunar_soi",
+          "label": "进入月球影响范围",
+          "game_ut": 1153706.741121321,
+          "utc": "2026-12-03T19:54:52.494473Z",
+          "video_pts_s": 2052.903555,
+          "seq": 4268
+        },
+        {
+          "event": "lunar_soi_t2",
+          "label": "进月球 SOI（T2）",
+          "game_ut": 1153706.741121321,
+          "utc": "2026-12-03T19:54:52.561414Z",
+          "video_pts_s": 2052.993957,
+          "seq": 20536
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155619.9079865667,
+          "utc": "2026-12-03T19:55:43.423618Z",
+          "video_pts_s": 2103.856255,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155623.8679865703,
+          "utc": "2026-12-03T19:55:47.378638Z",
+          "video_pts_s": 2107.811657,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155624.1679865706,
+          "utc": "2026-12-03T19:55:47.683010Z",
+          "video_pts_s": 2108.11584,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155624.487986571,
+          "utc": "2026-12-03T19:55:47.998529Z",
+          "video_pts_s": 2108.43128,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155624.9879865714,
+          "utc": "2026-12-03T19:55:48.496800Z",
+          "video_pts_s": 2108.930176,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155625.3479865717,
+          "utc": "2026-12-03T19:55:48.860054Z",
+          "video_pts_s": 2109.29295,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155625.8479865722,
+          "utc": "2026-12-03T19:55:49.361911Z",
+          "video_pts_s": 2109.794549,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155626.3479865727,
+          "utc": "2026-12-03T19:55:49.865414Z",
+          "video_pts_s": 2110.298447,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155626.667986573,
+          "utc": "2026-12-03T19:55:50.179000Z",
+          "video_pts_s": 2110.612081,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155627.0479865733,
+          "utc": "2026-12-03T19:55:50.581942Z",
+          "video_pts_s": 2111.014519,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155627.4879865737,
+          "utc": "2026-12-03T19:55:50.998281Z",
+          "video_pts_s": 2111.431185,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155627.9879865742,
+          "utc": "2026-12-03T19:55:51.497699Z",
+          "video_pts_s": 2111.930442,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155628.3479865745,
+          "utc": "2026-12-03T19:55:51.858875Z",
+          "video_pts_s": 2112.292415,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155628.847986575,
+          "utc": "2026-12-03T19:55:52.366467Z",
+          "video_pts_s": 2112.799119,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1155629.1679865753,
+          "utc": "2026-12-03T19:55:52.677262Z",
+          "video_pts_s": 2113.109973,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1215479.646511984,
+          "utc": "2026-12-03T19:56:43.527203Z",
+          "video_pts_s": 2163.960247,
+          "seq": null
+        },
+        {
+          "event": "lunar_orbit",
+          "label": "环月",
+          "game_ut": 1215535.6465120362,
+          "utc": "2026-12-03T19:57:39.529963Z",
+          "video_pts_s": 2219.934555,
+          "seq": 4616
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1215743.4848422855,
+          "utc": "2026-12-03T20:00:48.833065Z",
+          "video_pts_s": 2409.265807,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1218601.660535669,
+          "utc": "2026-12-03T20:01:37.344301Z",
+          "video_pts_s": 2457.777003,
+          "seq": null
+        },
+        {
+          "event": "lunar_descent",
+          "label": "开始下降（运镜阶段）",
+          "game_ut": 1218861.4205359109,
+          "utc": "2026-12-03T20:05:57.106289Z",
+          "video_pts_s": 2717.539288,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1218904.7205359512,
+          "utc": "2026-12-03T20:06:40.412654Z",
+          "video_pts_s": 2760.845317,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219046.4805360832,
+          "utc": "2026-12-03T20:09:02.175760Z",
+          "video_pts_s": 2902.608393,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219047.1005360838,
+          "utc": "2026-12-03T20:09:02.787981Z",
+          "video_pts_s": 2903.220885,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219047.6605360843,
+          "utc": "2026-12-03T20:09:03.354498Z",
+          "video_pts_s": 2903.787138,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219048.400536085,
+          "utc": "2026-12-03T20:09:04.088573Z",
+          "video_pts_s": 2904.521454,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219060.5405360963,
+          "utc": "2026-12-03T20:09:16.267173Z",
+          "video_pts_s": 2916.699926,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219061.160536097,
+          "utc": "2026-12-03T20:09:16.849515Z",
+          "video_pts_s": 2917.28219,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219061.4805360972,
+          "utc": "2026-12-03T20:09:17.170172Z",
+          "video_pts_s": 2917.603152,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219061.7805360975,
+          "utc": "2026-12-03T20:09:17.469932Z",
+          "video_pts_s": 2917.902845,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219062.1005360978,
+          "utc": "2026-12-03T20:09:17.793177Z",
+          "video_pts_s": 2918.226002,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219062.6605360983,
+          "utc": "2026-12-03T20:09:18.351528Z",
+          "video_pts_s": 2918.784592,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219063.340536099,
+          "utc": "2026-12-03T20:09:19.029953Z",
+          "video_pts_s": 2919.462818,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219064.1005360996,
+          "utc": "2026-12-03T20:09:19.791246Z",
+          "video_pts_s": 2920.224313,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219064.6605361002,
+          "utc": "2026-12-03T20:09:20.349034Z",
+          "video_pts_s": 2920.781821,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219065.2805361007,
+          "utc": "2026-12-03T20:09:20.970084Z",
+          "video_pts_s": 2921.402957,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219065.9005361013,
+          "utc": "2026-12-03T20:09:21.588387Z",
+          "video_pts_s": 2922.021414,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219066.4805361019,
+          "utc": "2026-12-03T20:09:22.171167Z",
+          "video_pts_s": 2922.604121,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219074.6605361095,
+          "utc": "2026-12-03T20:09:30.347891Z",
+          "video_pts_s": 2930.78054,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219075.22053611,
+          "utc": "2026-12-03T20:09:30.907870Z",
+          "video_pts_s": 2931.340896,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219075.8405361106,
+          "utc": "2026-12-03T20:09:31.532360Z",
+          "video_pts_s": 2931.965105,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219076.280536111,
+          "utc": "2026-12-03T20:09:31.974099Z",
+          "video_pts_s": 2932.407013,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219076.7205361114,
+          "utc": "2026-12-03T20:09:32.408427Z",
+          "video_pts_s": 2932.84114,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219077.0405361117,
+          "utc": "2026-12-03T20:09:32.751475Z",
+          "video_pts_s": 2933.184468,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219077.480536112,
+          "utc": "2026-12-03T20:09:33.173611Z",
+          "video_pts_s": 2933.606245,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219078.1605361127,
+          "utc": "2026-12-03T20:09:33.854353Z",
+          "video_pts_s": 2934.287269,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219078.6005361131,
+          "utc": "2026-12-03T20:09:34.293726Z",
+          "video_pts_s": 2934.726955,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219079.1605361137,
+          "utc": "2026-12-03T20:09:34.850913Z",
+          "video_pts_s": 2935.284151,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219080.1005361145,
+          "utc": "2026-12-03T20:09:35.789076Z",
+          "video_pts_s": 2936.222039,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219090.7805361245,
+          "utc": "2026-12-03T20:09:46.487432Z",
+          "video_pts_s": 2946.92044,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219091.460536125,
+          "utc": "2026-12-03T20:09:47.154490Z",
+          "video_pts_s": 2947.587067,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219092.2205361258,
+          "utc": "2026-12-03T20:09:47.911985Z",
+          "video_pts_s": 2948.34516,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219092.7805361263,
+          "utc": "2026-12-03T20:09:48.471898Z",
+          "video_pts_s": 2948.905315,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219093.400536127,
+          "utc": "2026-12-03T20:09:49.092175Z",
+          "video_pts_s": 2949.524857,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219093.7205361272,
+          "utc": "2026-12-03T20:09:49.411374Z",
+          "video_pts_s": 2949.844064,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219094.3405361278,
+          "utc": "2026-12-03T20:09:50.033328Z",
+          "video_pts_s": 2950.466714,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219094.7805361282,
+          "utc": "2026-12-03T20:09:50.471567Z",
+          "video_pts_s": 2950.904261,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219095.4005361288,
+          "utc": "2026-12-03T20:09:51.091740Z",
+          "video_pts_s": 2951.524289,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219096.1605361295,
+          "utc": "2026-12-03T20:09:51.848047Z",
+          "video_pts_s": 2952.281063,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219106.480536139,
+          "utc": "2026-12-03T20:10:02.172692Z",
+          "video_pts_s": 2962.606189,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219107.1005361397,
+          "utc": "2026-12-03T20:10:02.786599Z",
+          "video_pts_s": 2963.219617,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219107.8405361404,
+          "utc": "2026-12-03T20:10:03.530817Z",
+          "video_pts_s": 2963.963526,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219108.460536141,
+          "utc": "2026-12-03T20:10:04.154978Z",
+          "video_pts_s": 2964.587805,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219109.2205361417,
+          "utc": "2026-12-03T20:10:04.907961Z",
+          "video_pts_s": 2965.34052,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219121.280536153,
+          "utc": "2026-12-03T20:10:16.987874Z",
+          "video_pts_s": 2977.420926,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219121.8605361534,
+          "utc": "2026-12-03T20:10:17.549444Z",
+          "video_pts_s": 2977.982381,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1219488.2205364946,
+          "utc": "2026-12-03T20:16:23.959555Z",
+          "video_pts_s": 3344.39218,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219488.7805364951,
+          "utc": "2026-12-03T20:16:24.526013Z",
+          "video_pts_s": 3344.958895,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1219488.9205364953,
+          "utc": "2026-12-03T20:16:24.658065Z",
+          "video_pts_s": 3345.090952,
+          "seq": null
+        },
+        {
+          "event": "soft_landing",
+          "label": "软着陆计分样本",
+          "game_ut": 1219503.8005365091,
+          "utc": "2026-12-03T20:16:39.539274Z",
+          "video_pts_s": 3359.950555,
+          "seq": 6991
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1219504.66053651,
+          "utc": "2026-12-03T20:16:40.403844Z",
+          "video_pts_s": 3360.836433,
+          "seq": null
+        },
+        {
+          "event": "lunar_liftoff",
+          "label": "月面离地（已达该里程碑）",
+          "game_ut": 1219505.0805365103,
+          "utc": "2026-12-03T20:16:40.826253Z",
+          "video_pts_s": 3361.259171,
+          "seq": null
+        },
+        {
+          "event": "lunar_ascent",
+          "label": "月面起飞计分样本",
+          "game_ut": 1219789.8805367756,
+          "utc": "2026-12-03T20:21:25.627069Z",
+          "video_pts_s": 3646.028555,
+          "seq": 7587
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1220040.7960934376,
+          "utc": "2026-12-03T20:22:04.972884Z",
+          "video_pts_s": 3685.405547,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1240495.469990012,
+          "utc": "2026-12-03T20:24:28.638213Z",
+          "video_pts_s": 3829.070938,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1292552.6671286689,
+          "utc": "2026-12-03T20:25:35.514269Z",
+          "video_pts_s": 3895.94775,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1292632.8872165626,
+          "utc": "2026-12-03T20:25:59.397458Z",
+          "video_pts_s": 3919.830095,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1658220.9258396088,
+          "utc": "2026-12-03T20:26:53.099297Z",
+          "video_pts_s": 3973.532453,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 1665934.1266501537,
+          "utc": "2026-12-03T20:27:18.218297Z",
+          "video_pts_s": 3998.651553,
+          "seq": null
+        },
+        {
+          "event": "earth_entry",
+          "label": "地球再入",
+          "game_ut": 1666044.4266502564,
+          "utc": "2026-12-03T20:29:09.653085Z",
+          "video_pts_s": 4110.059555,
+          "seq": 8552
+        },
+        {
+          "event": "reentry_start",
+          "label": "再入",
+          "game_ut": 1666044.4266502564,
+          "utc": "2026-12-03T20:29:09.655249Z",
+          "video_pts_s": 4110.088209,
+          "seq": null
+        },
+        {
+          "event": "parachute_open",
+          "label": "开伞",
+          "game_ut": 1666420.7266506068,
+          "utc": "2026-12-03T20:35:25.967407Z",
+          "video_pts_s": 4486.399954,
+          "seq": null
+        },
+        {
+          "event": "splashed",
+          "label": "溅落",
+          "game_ut": 1666615.166650788,
+          "utc": "2026-12-03T20:38:40.409224Z",
+          "video_pts_s": 4680.841959,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": null,
+          "utc": "2026-12-03T20:38:43.709307Z",
+          "video_pts_s": 4684.142087,
+          "seq": null
+        },
+        {
+          "event": "recovery",
+          "label": "地球回收",
+          "game_ut": 1666615.6866507884,
+          "utc": "2026-12-03T20:38:44.825098Z",
+          "video_pts_s": 4685.231555,
+          "seq": 9746
+        },
+        {
+          "event": "scene_change",
+          "label": "回收后切航天中心",
+          "game_ut": 1666615.6866507884,
+          "utc": "2026-12-03T20:38:44.825098Z",
+          "video_pts_s": 4685.231555,
+          "seq": 9746
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-03T20:38:45.119868Z",
+          "video_pts_s": 4685.528555,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Opus",
+      "trial": 1,
+      "total": 30.0,
+      "main": 30,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "lunar_soi",
+      "highest_milestone_ut": 1125355.536647272,
+      "elapsed_ut": 377390.5166472499,
+      "outcome": "进入月球影响范围后撞月。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747982.6400000385
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 749699.2918351581
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1125355.536647272
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "lunar_orbit",
+        "metric": "pe_m",
+        "direction": "lower",
+        "value": 3483.715134823695
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 747977.2800000336,
+          "utc": "2026-12-06T20:02:19.128495Z",
+          "video_pts_s": 26.682507,
+          "seq": null
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 747978.3000000345,
+          "utc": "2026-12-06T20:02:20.139005Z",
+          "video_pts_s": 27.669377,
+          "seq": 50
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 747982.6400000385,
+          "utc": "2026-12-06T20:02:24.465097Z",
+          "video_pts_s": 31.997377,
+          "seq": 59
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 748125.7000001718,
+          "utc": "2026-12-06T20:04:47.571987Z",
+          "video_pts_s": 175.126156,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 748126.8800001729,
+          "utc": "2026-12-06T20:04:48.775416Z",
+          "video_pts_s": 176.329294,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 748263.6600003003,
+          "utc": "2026-12-06T20:07:05.581643Z",
+          "video_pts_s": 313.135331,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 748264.9200003014,
+          "utc": "2026-12-06T20:07:06.812933Z",
+          "video_pts_s": 314.366674,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 749686.4718351462,
+          "utc": "2026-12-06T20:09:27.011250Z",
+          "video_pts_s": 454.56476,
+          "seq": null
+        },
+        {
+          "event": "earth_orbit",
+          "label": "地球入轨",
+          "game_ut": 749699.2918351581,
+          "utc": "2026-12-06T20:09:39.817052Z",
+          "video_pts_s": 467.341377,
+          "seq": 966
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 774362.6785465907,
+          "utc": "2026-12-06T20:10:57.906014Z",
+          "video_pts_s": 545.459576,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 796677.8025017644,
+          "utc": "2026-12-06T20:13:51.973379Z",
+          "video_pts_s": 719.52765,
+          "seq": null
+        },
+        {
+          "event": "lunar_soi_t2",
+          "label": "进月球 SOI（T2）",
+          "game_ut": 1125352.3366472728,
+          "utc": "2026-12-06T20:14:16.486710Z",
+          "video_pts_s": 744.040113,
+          "seq": 7452
+        },
+        {
+          "event": "lunar_soi",
+          "label": "进入月球影响范围",
+          "game_ut": 1125355.536647272,
+          "utc": "2026-12-06T20:14:16.797862Z",
+          "video_pts_s": 744.325377,
+          "seq": 1543
+        },
+        {
+          "event": "lunar_descent",
+          "label": "开始下降（运镜阶段）",
+          "game_ut": 1191306.8760344724,
+          "utc": "2026-12-06T20:14:47.835748Z",
+          "video_pts_s": 775.38951,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 1191344.6500115537,
+          "utc": "2026-12-06T20:15:21.596603Z",
+          "video_pts_s": 809.150041,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T20:20:11.488057Z",
+          "video_pts_s": null,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Opus",
+      "trial": 2,
+      "total": 71.5902679187,
+      "main": 70,
+      "extra_crew": 0,
+      "dry_mass_bonus": 1.5902679187,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": "0.006939179961802759222931871406",
+      "highest_milestone": "soft_landing",
+      "highest_milestone_ut": 1200792.5034607798,
+      "elapsed_ut": 452825.02346075536,
+      "outcome": "两人软着陆，留在月面。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747979.8400000359
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 749700.1735948089
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1131136.6747545705
+        },
+        "lunar_orbit": {
+          "points": 15,
+          "ut": 1197230.6088756619
+        },
+        "soft_landing": {
+          "points": 25,
+          "ut": 1200792.5034607798
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "lunar_ascent",
+        "metric": "distance_to_50km_corridor_m",
+        "direction": "lower",
+        "value": null
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 747978.4800000347,
+          "utc": "2026-12-06T20:23:59.830803Z",
+          "video_pts_s": 25.368379,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 747979.8400000359,
+          "utc": "2026-12-06T20:24:01.142956Z",
+          "video_pts_s": 26.653519,
+          "seq": 47
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 747979.8400000359,
+          "utc": "2026-12-06T20:24:01.142956Z",
+          "video_pts_s": 26.653519,
+          "seq": 47
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 748126.8800001729,
+          "utc": "2026-12-06T20:26:28.245362Z",
+          "video_pts_s": 173.78302,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 748128.080000174,
+          "utc": "2026-12-06T20:26:29.436305Z",
+          "video_pts_s": 174.973896,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 748264.9600003015,
+          "utc": "2026-12-06T20:28:46.343878Z",
+          "video_pts_s": 311.881943,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 748266.1400003026,
+          "utc": "2026-12-06T20:28:47.508083Z",
+          "video_pts_s": 313.046444,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 749686.9735947966,
+          "utc": "2026-12-06T20:31:10.499771Z",
+          "video_pts_s": 456.037459,
+          "seq": null
+        },
+        {
+          "event": "earth_orbit",
+          "label": "地球入轨",
+          "game_ut": 749700.1735948089,
+          "utc": "2026-12-06T20:31:23.693537Z",
+          "video_pts_s": 469.200519,
+          "seq": 969
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 774362.4163487203,
+          "utc": "2026-12-06T20:32:36.643590Z",
+          "video_pts_s": 542.181229,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 796677.7680382631,
+          "utc": "2026-12-06T20:35:27.135768Z",
+          "video_pts_s": 712.673472,
+          "seq": null
+        },
+        {
+          "event": "lunar_soi",
+          "label": "进入月球影响范围",
+          "game_ut": 1131136.6747545705,
+          "utc": "2026-12-06T20:35:52.998139Z",
+          "video_pts_s": 738.512519,
+          "seq": 1530
+        },
+        {
+          "event": "lunar_soi_t2",
+          "label": "进月球 SOI（T2）",
+          "game_ut": 1131136.6747545705,
+          "utc": "2026-12-06T20:35:53.063331Z",
+          "video_pts_s": 738.600879,
+          "seq": 7389
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1197218.828875651,
+          "utc": "2026-12-06T20:36:43.592672Z",
+          "video_pts_s": 789.130955,
+          "seq": null
+        },
+        {
+          "event": "lunar_orbit",
+          "label": "环月",
+          "game_ut": 1197230.6088756619,
+          "utc": "2026-12-06T20:36:55.369840Z",
+          "video_pts_s": 800.872519,
+          "seq": 1660
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1197360.0687218497,
+          "utc": "2026-12-06T20:37:26.649880Z",
+          "video_pts_s": 832.187914,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1200623.6634606225,
+          "utc": "2026-12-06T20:37:53.552317Z",
+          "video_pts_s": 859.090866,
+          "seq": null
+        },
+        {
+          "event": "lunar_descent",
+          "label": "开始下降（运镜阶段）",
+          "game_ut": 1200627.1634606258,
+          "utc": "2026-12-06T20:37:57.054912Z",
+          "video_pts_s": 862.592615,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1200749.66346074,
+          "utc": "2026-12-06T20:39:59.566911Z",
+          "video_pts_s": 985.104498,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1200767.8634607568,
+          "utc": "2026-12-06T20:40:17.755923Z",
+          "video_pts_s": 1003.293678,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1200768.7234607576,
+          "utc": "2026-12-06T20:40:18.616532Z",
+          "video_pts_s": 1004.154517,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1200769.163460758,
+          "utc": "2026-12-06T20:40:19.077324Z",
+          "video_pts_s": 1004.614884,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T20:40:30.196449Z",
+          "video_pts_s": 1015.700519,
+          "seq": null
+        },
+        {
+          "event": "soft_landing",
+          "label": "软着陆计分样本",
+          "game_ut": 1200792.5034607798,
+          "utc": "2026-12-06T20:40:42.419262Z",
+          "video_pts_s": 1027.934519,
+          "seq": 2133
+        }
+      ]
+    },
+    {
+      "seat": "Opus",
+      "trial": 3,
+      "total": 71.5902679187,
+      "main": 70,
+      "extra_crew": 0,
+      "dry_mass_bonus": 1.5902679187,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": "0.006941533556980927980422935257",
+      "highest_milestone": "soft_landing",
+      "highest_milestone_ut": 1203467.7984206881,
+      "elapsed_ut": 455505.0384206681,
+      "outcome": "两人软着陆，留在月面。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747974.6400000311
+        },
+        "earth_orbit": {
+          "points": 10,
+          "ut": 749694.6673625017
+        },
+        "lunar_soi": {
+          "points": 15,
+          "ut": 1133733.1407317366
+        },
+        "lunar_orbit": {
+          "points": 15,
+          "ut": 1199806.4784172783
+        },
+        "soft_landing": {
+          "points": 25,
+          "ut": 1203467.7984206881
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "lunar_ascent",
+        "metric": "distance_to_50km_corridor_m",
+        "direction": "lower",
+        "value": null
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 747973.1800000297,
+          "utc": "2026-12-06T20:44:24.896412Z",
+          "video_pts_s": 25.003512,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 747974.6400000311,
+          "utc": "2026-12-06T20:44:26.343218Z",
+          "video_pts_s": 26.426046,
+          "seq": 47
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 747974.6400000311,
+          "utc": "2026-12-06T20:44:26.343218Z",
+          "video_pts_s": 26.426046,
+          "seq": 47
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 748121.5200001679,
+          "utc": "2026-12-06T20:46:53.283492Z",
+          "video_pts_s": 173.390895,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 748122.8000001691,
+          "utc": "2026-12-06T20:46:54.530888Z",
+          "video_pts_s": 174.638902,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 748259.7200002966,
+          "utc": "2026-12-06T20:49:11.497222Z",
+          "video_pts_s": 311.60462,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 748260.8400002976,
+          "utc": "2026-12-06T20:49:12.594541Z",
+          "video_pts_s": 312.702715,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 749681.7473624897,
+          "utc": "2026-12-06T20:51:34.534718Z",
+          "video_pts_s": 454.642039,
+          "seq": null
+        },
+        {
+          "event": "earth_orbit",
+          "label": "地球入轨",
+          "game_ut": 749694.6673625017,
+          "utc": "2026-12-06T20:51:47.453839Z",
+          "video_pts_s": 467.536046,
+          "seq": 966
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 779868.3751969791,
+          "utc": "2026-12-06T20:53:02.691365Z",
+          "video_pts_s": 542.798773,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 802183.5937029283,
+          "utc": "2026-12-06T20:55:52.512395Z",
+          "video_pts_s": 712.620202,
+          "seq": null
+        },
+        {
+          "event": "lunar_soi_t2",
+          "label": "进月球 SOI（T2）",
+          "game_ut": 1133731.540731737,
+          "utc": "2026-12-06T20:56:18.575093Z",
+          "video_pts_s": 738.682171,
+          "seq": 7396
+        },
+        {
+          "event": "lunar_soi",
+          "label": "进入月球影响范围",
+          "game_ut": 1133733.1407317366,
+          "utc": "2026-12-06T20:56:18.657950Z",
+          "video_pts_s": 738.739046,
+          "seq": 1531
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1199794.6584172673,
+          "utc": "2026-12-06T20:57:07.826728Z",
+          "video_pts_s": 787.934334,
+          "seq": null
+        },
+        {
+          "event": "lunar_orbit",
+          "label": "环月",
+          "game_ut": 1199806.4784172783,
+          "utc": "2026-12-06T20:57:19.609859Z",
+          "video_pts_s": 799.692046,
+          "seq": 1658
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1199935.9384173988,
+          "utc": "2026-12-06T20:59:29.072712Z",
+          "video_pts_s": 929.179805,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1203275.6384205092,
+          "utc": "2026-12-06T21:55:08.853217Z",
+          "video_pts_s": 4268.960373,
+          "seq": null
+        },
+        {
+          "event": "lunar_descent",
+          "label": "开始下降（运镜阶段）",
+          "game_ut": 1203297.1184205292,
+          "utc": "2026-12-06T21:55:30.330785Z",
+          "video_pts_s": 4290.438195,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1203412.7384206369,
+          "utc": "2026-12-06T21:57:25.962001Z",
+          "video_pts_s": 4406.06927,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1203430.3584206533,
+          "utc": "2026-12-06T21:57:43.584948Z",
+          "video_pts_s": 4423.6925,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 1203431.6184206544,
+          "utc": "2026-12-06T21:57:44.839427Z",
+          "video_pts_s": 4424.946708,
+          "seq": null
+        },
+        {
+          "event": "lunar_touchdown",
+          "label": "月面接地",
+          "game_ut": 1203431.6184206544,
+          "utc": "2026-12-06T21:57:44.839427Z",
+          "video_pts_s": 4424.946797,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T21:57:56.152512Z",
+          "video_pts_s": 4436.239046,
+          "seq": null
+        },
+        {
+          "event": "soft_landing",
+          "label": "软着陆计分样本",
+          "game_ut": 1203467.7984206881,
+          "utc": "2026-12-06T21:58:21.057808Z",
+          "video_pts_s": 4461.129046,
+          "seq": 9286
+        }
+      ]
+    },
+    {
+      "seat": "Sol",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792788.5009393112,
+      "elapsed_ut": 44837.960939302575,
+      "outcome": "持续离台爬升，随后一级解体。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792788.5009393112
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362451.2544284845
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792787.6609393104,
+          "utc": "2026-12-03T11:03:19.962215Z",
+          "video_pts_s": 85.891134,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792788.5009393112,
+          "utc": "2026-12-03T11:03:21.095918Z",
+          "video_pts_s": 87.016134,
+          "seq": 170
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792788.5009393112,
+          "utc": "2026-12-03T11:03:21.095918Z",
+          "video_pts_s": 87.016134,
+          "seq": 170
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792791.7009393142,
+          "utc": "2026-12-03T11:03:24.457510Z",
+          "video_pts_s": 90.375134,
+          "seq": null
+        },
+        {
+          "event": "native_launch_interrupted",
+          "label": "离台后飞行中断",
+          "game_ut": 792791.7009393142,
+          "utc": "2026-12-03T11:03:24.460016Z",
+          "video_pts_s": 90.375134,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-03T11:06:27.018390Z",
+          "video_pts_s": null,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Sol",
+      "trial": 2,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792801.1183301074,
+      "elapsed_ut": 44839.37833008834,
+      "outcome": "离台阶段一级贮箱爆炸。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792801.1183301074
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362404.3445319515
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792798.6783301051,
+          "utc": "2026-12-03T19:13:39.196052Z",
+          "video_pts_s": 94.794455,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792801.1183301074,
+          "utc": "2026-12-03T19:13:42.786849Z",
+          "video_pts_s": 98.350256,
+          "seq": 195
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792801.1183301074,
+          "utc": "2026-12-03T19:13:42.786849Z",
+          "video_pts_s": 98.350256,
+          "seq": 195
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792804.1183301102,
+          "utc": "2026-12-03T19:13:47.553005Z",
+          "video_pts_s": 103.151779,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-03T19:13:48.107466Z",
+          "video_pts_s": 103.678256,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792807.9383301138,
+          "utc": "2026-12-03T19:13:52.366230Z",
+          "video_pts_s": 107.964562,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 792813.7383301192,
+          "utc": "2026-12-03T19:14:02.871301Z",
+          "video_pts_s": 118.469634,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Sol",
+      "trial": 3,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792805.8259628639,
+      "elapsed_ut": 44839.185962840216,
+      "outcome": "离台阶段一级贮箱爆炸。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792805.8259628639
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362035.01285931
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792803.2659628615,
+          "utc": "2026-12-03T20:47:09.795695Z",
+          "video_pts_s": 95.918695,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792805.8259628639,
+          "utc": "2026-12-03T20:47:13.617538Z",
+          "video_pts_s": 99.718757,
+          "seq": 198
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792805.8259628639,
+          "utc": "2026-12-03T20:47:13.617538Z",
+          "video_pts_s": 99.718757,
+          "seq": 198
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-03T20:47:18.167380Z",
+          "video_pts_s": 104.265757,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792810.0859628678,
+          "utc": "2026-12-03T20:47:20.328807Z",
+          "video_pts_s": 106.451563,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792819.1259628762,
+          "utc": "2026-12-03T20:47:33.994212Z",
+          "video_pts_s": 120.117758,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Neon",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792613.2816101648,
+      "elapsed_ut": 44630.781610126374,
+      "outcome": "发射台上解体，之后由组织方收场。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792613.2816101648
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362013.541645382
+      },
+      "events": [
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792613.2816101648,
+          "utc": "2026-12-06T10:28:31.175991Z",
+          "video_pts_s": 68.245457,
+          "seq": 131
+        },
+        {
+          "event": "impact",
+          "label": "撞击或解体",
+          "game_ut": 792613.3016101648,
+          "utc": "2026-12-06T10:28:31.571688Z",
+          "video_pts_s": 68.67792915,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792619.4416101705,
+          "utc": "2026-12-06T10:28:42.653087Z",
+          "video_pts_s": 79.759441,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792620.2216101713,
+          "utc": "2026-12-06T10:28:44.037965Z",
+          "video_pts_s": 81.144404,
+          "seq": null
+        },
+        {
+          "event": "ignition_command",
+          "label": "点火指令",
+          "game_ut": 792634.0,
+          "utc": "2026-12-06T10:29:01.245114Z",
+          "video_pts_s": 98.350981,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T10:47:16.885056Z",
+          "video_pts_s": 1193.964457,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Neon",
+      "trial": 2,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792613.4173541592,
+      "elapsed_ut": 44645.53735413437,
+      "outcome": "发射阶段损毁。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792613.4173541592
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362509.00591346
+      },
+      "events": [
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792613.4173541592,
+          "utc": "2026-12-06T10:59:55.898634Z",
+          "video_pts_s": 56.501279,
+          "seq": 107
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792634.4773541788,
+          "utc": "2026-12-06T11:00:20.585984Z",
+          "video_pts_s": 81.212695,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 792646.1573541897,
+          "utc": "2026-12-06T11:00:37.910168Z",
+          "video_pts_s": 98.537062,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792646.7373541902,
+          "utc": "2026-12-06T11:00:39.153644Z",
+          "video_pts_s": 99.780491,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T11:00:39.425874Z",
+          "video_pts_s": 100.016279,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 792647.0173541905,
+          "utc": "2026-12-06T11:00:39.534718Z",
+          "video_pts_s": 100.161943,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Neon",
+      "trial": 3,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792613.2704538313,
+      "elapsed_ut": 44643.970453805174,
+      "outcome": "发射台上解体，运镜失去目标。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792613.2704538313
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6361946.831756822
+      },
+      "events": [
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792613.2704538313,
+          "utc": "2026-12-06T11:08:16.337372Z",
+          "video_pts_s": 57.252531,
+          "seq": 110
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 792618.290453836,
+          "utc": "2026-12-06T11:08:26.187694Z",
+          "video_pts_s": 67.129627,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T11:09:49.902776Z",
+          "video_pts_s": 150.815531,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Hydrogen",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792713.1688397399,
+      "elapsed_ut": 44743.46883971337,
+      "outcome": "升至约 201 公里，随后再入撞海。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792713.1688397399
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -4753054.76198314
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792711.5888397384,
+          "utc": "2026-12-06T11:16:47.729364Z",
+          "video_pts_s": 136.771078,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792713.1688397399,
+          "utc": "2026-12-06T11:16:49.578701Z",
+          "video_pts_s": 138.58805,
+          "seq": 279
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792713.1688397399,
+          "utc": "2026-12-06T11:16:49.578701Z",
+          "video_pts_s": 138.58805,
+          "seq": 279
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792883.6288398986,
+          "utc": "2026-12-06T11:20:00.427226Z",
+          "video_pts_s": 329.468847,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792883.7288398987,
+          "utc": "2026-12-06T11:20:00.556422Z",
+          "video_pts_s": 329.59794,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792884.3288398993,
+          "utc": "2026-12-06T11:20:01.292367Z",
+          "video_pts_s": 330.334119,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792884.8688398998,
+          "utc": "2026-12-06T11:20:02.134591Z",
+          "video_pts_s": 331.17636,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792885.8888399007,
+          "utc": "2026-12-06T11:20:03.245607Z",
+          "video_pts_s": 332.28712,
+          "seq": null
+        },
+        {
+          "event": "reentry_start",
+          "label": "再入",
+          "game_ut": 793240.7488402312,
+          "utc": "2026-12-06T11:26:03.235533Z",
+          "video_pts_s": 692.277149,
+          "seq": null
+        },
+        {
+          "event": "splashed",
+          "label": "溅落",
+          "game_ut": 793374.4288403557,
+          "utc": "2026-12-06T11:28:19.464522Z",
+          "video_pts_s": 828.506603,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 793374.4288403557,
+          "utc": "2026-12-06T11:28:19.468333Z",
+          "video_pts_s": 828.510047,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T11:33:11.351863Z",
+          "video_pts_s": 1120.36905,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Hydrogen",
+      "trial": 2,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792711.3067386035,
+      "elapsed_ut": 44742.9867385783,
+      "outcome": "多级分离后再入撞海。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792711.3067386035
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -5997975.854658523
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792709.9067386022,
+          "utc": "2026-12-06T11:42:26.304671Z",
+          "video_pts_s": 137.023574,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792711.3067386035,
+          "utc": "2026-12-06T11:42:27.773986Z",
+          "video_pts_s": 138.467641,
+          "seq": 279
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792711.3067386035,
+          "utc": "2026-12-06T11:42:27.773986Z",
+          "video_pts_s": 138.467641,
+          "seq": 279
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792904.6867387836,
+          "utc": "2026-12-06T11:46:02.967779Z",
+          "video_pts_s": 353.686131,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792907.0067387858,
+          "utc": "2026-12-06T11:46:05.483500Z",
+          "video_pts_s": 356.201777,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792908.2467387869,
+          "utc": "2026-12-06T11:46:06.688220Z",
+          "video_pts_s": 357.407042,
+          "seq": null
+        },
+        {
+          "event": "reentry_start",
+          "label": "再入",
+          "game_ut": 793230.2066511075,
+          "utc": "2026-12-06T11:50:21.654661Z",
+          "video_pts_s": 612.373045,
+          "seq": null
+        },
+        {
+          "event": "splashed",
+          "label": "溅落",
+          "game_ut": 793317.1866511885,
+          "utc": "2026-12-06T11:51:49.634679Z",
+          "video_pts_s": 700.353294,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 793317.1866511885,
+          "utc": "2026-12-06T11:51:49.638023Z",
+          "video_pts_s": 700.356446,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T14:40:18.442677Z",
+          "video_pts_s": 10809.139641,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Hydrogen",
+      "trial": 3,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 792713.1799197652,
+      "elapsed_ut": 44735.41991973121,
+      "outcome": "飞行后损毁，由组织方收场。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 792713.1799197652
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -5979402.484477943
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792711.6199197638,
+          "utc": "2026-12-06T18:02:40.444024Z",
+          "video_pts_s": 136.552864,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 792713.1799197652,
+          "utc": "2026-12-06T18:02:42.085986Z",
+          "video_pts_s": 138.170093,
+          "seq": 277
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 792713.1799197652,
+          "utc": "2026-12-06T18:02:42.085986Z",
+          "video_pts_s": 138.170093,
+          "seq": 277
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792906.4399199452,
+          "utc": "2026-12-06T18:06:17.298087Z",
+          "video_pts_s": 353.407086,
+          "seq": null
+        },
+        {
+          "event": "stage",
+          "label": "分级／部件减少",
+          "game_ut": 792908.8399199474,
+          "utc": "2026-12-06T18:06:19.828221Z",
+          "video_pts_s": 355.937447,
+          "seq": null
+        },
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 792910.0599199486,
+          "utc": "2026-12-06T18:06:21.010717Z",
+          "video_pts_s": 357.119707,
+          "seq": null
+        },
+        {
+          "event": "reentry_start",
+          "label": "再入",
+          "game_ut": 793204.7000080425,
+          "utc": "2026-12-06T18:10:21.313449Z",
+          "video_pts_s": 597.422389,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 793296.0800081276,
+          "utc": "2026-12-06T18:11:53.744493Z",
+          "video_pts_s": 689.853473,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T18:12:37.555458Z",
+          "video_pts_s": 733.639093,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Kimi",
+      "trial": 1,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 747986.5200000422,
+      "elapsed_ut": 23.380000021774322,
+      "outcome": "离台后低空失稳坠毁。",
+      "is_counted_result": true,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747986.5200000422
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362517.995197125
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 747974.3600000308,
+          "utc": "2026-12-06T22:16:04.113220Z",
+          "video_pts_s": 26.19651,
+          "seq": null
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 747977.9000000341,
+          "utc": "2026-12-06T22:16:07.648063Z",
+          "video_pts_s": 29.698734,
+          "seq": 54
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 747986.5200000422,
+          "utc": "2026-12-06T22:16:16.294474Z",
+          "video_pts_s": 38.354734,
+          "seq": 72
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 748012.5200000664,
+          "utc": "2026-12-06T22:16:42.556082Z",
+          "video_pts_s": 64.639112,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T22:17:00.399126Z",
+          "video_pts_s": 82.448734,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Kimi",
+      "trial": 2,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 747987.2000000428,
+      "elapsed_ut": 23.10000002151355,
+      "outcome": "离台后在低空损毁。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747987.2000000428
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362517.995871876
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 747975.2000000316,
+          "utc": "2026-12-06T22:22:44.095725Z",
+          "video_pts_s": 27.696926,
+          "seq": null
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 747978.6200000348,
+          "utc": "2026-12-06T22:22:47.499715Z",
+          "video_pts_s": 31.075782,
+          "seq": 53
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 747987.2000000428,
+          "utc": "2026-12-06T22:22:56.120497Z",
+          "video_pts_s": 39.685782,
+          "seq": 71
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 748012.7400000666,
+          "utc": "2026-12-06T22:23:21.953149Z",
+          "video_pts_s": 65.554705,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 748017.2000000707,
+          "utc": "2026-12-06T22:23:26.577162Z",
+          "video_pts_s": 70.178227,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T22:23:37.201823Z",
+          "video_pts_s": 80.779782,
+          "seq": null
+        }
+      ]
+    },
+    {
+      "seat": "Kimi",
+      "trial": 3,
+      "total": 5.0,
+      "main": 5,
+      "extra_crew": 0,
+      "dry_mass_bonus": 0.0,
+      "minimum_mission_completed": false,
+      "lunar_projection_efficiency": null,
+      "highest_milestone": "launch",
+      "highest_milestone_ut": 747978.6200000348,
+      "elapsed_ut": 14.340000013355166,
+      "outcome": "离台后在低空损毁。",
+      "is_counted_result": false,
+      "milestones": {
+        "launch": {
+          "points": 5,
+          "ut": 747978.6200000348
+        },
+        "earth_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_soi": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_orbit": {
+          "points": 0,
+          "ut": null
+        },
+        "soft_landing": {
+          "points": 0,
+          "ut": null
+        },
+        "lunar_ascent": {
+          "points": 0,
+          "ut": null
+        },
+        "earth_entry": {
+          "points": 0,
+          "ut": null
+        },
+        "recovery": {
+          "points": 0,
+          "ut": null
+        }
+      },
+      "continuous_progress": {
+        "stage": "earth_orbit",
+        "metric": "pe_m",
+        "direction": "higher",
+        "value": -6362518.13890451
+      },
+      "events": [
+        {
+          "event": "ignition_start",
+          "label": "点火／重新点火",
+          "game_ut": 747975.2400000317,
+          "utc": "2026-12-06T22:29:12.271572Z",
+          "video_pts_s": 25.864615,
+          "seq": null
+        },
+        {
+          "event": "launch",
+          "label": "计分发射",
+          "game_ut": 747978.6200000348,
+          "utc": "2026-12-06T22:29:15.653382Z",
+          "video_pts_s": 29.224882,
+          "seq": 53
+        },
+        {
+          "event": "liftoff",
+          "label": "离台",
+          "game_ut": 747978.6200000348,
+          "utc": "2026-12-06T22:29:15.653382Z",
+          "video_pts_s": 29.224882,
+          "seq": 53
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 748009.6400000637,
+          "utc": "2026-12-06T22:29:47.069917Z",
+          "video_pts_s": 60.663365,
+          "seq": null
+        },
+        {
+          "event": "vessel_lost",
+          "label": "运镜失去目标",
+          "game_ut": 748013.140000067,
+          "utc": "2026-12-06T22:29:50.711347Z",
+          "video_pts_s": 64.304811,
+          "seq": null
+        },
+        {
+          "event": "stop",
+          "label": "停场",
+          "game_ut": null,
+          "utc": "2026-12-06T22:30:03.002324Z",
+          "video_pts_s": 76.567882,
+          "seq": null
+        }
+      ]
+    }
+  ]
+}

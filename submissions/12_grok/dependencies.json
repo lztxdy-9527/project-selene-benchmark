@@ -1,0 +1,13 @@
+{
+  "python": "LOCAL_WORKSPACE",
+  "entry": "entry.py",
+  "krpc": {
+    "version": "0.5.4",
+    "archive": "public/dependencies/krpc-python-0.5.4.zip",
+    "package": "krpc-0.5.4"
+  },
+  "sandbox": "sandbox.json",
+  "craft": "Selene9.craft",
+  "facility": "VAB",
+  "crew": []
+}

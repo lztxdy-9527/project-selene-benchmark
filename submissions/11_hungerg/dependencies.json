@@ -1,0 +1,10 @@
+{
+  "python": "LOCAL_WORKSPACE",
+  "packages": [
+    "krpc==0.5.4"
+  ],
+  "native_services": [
+    "SpaceCenter"
+  ],
+  "vendored_python_path": "vendor/krpc-0.5.4"
+}

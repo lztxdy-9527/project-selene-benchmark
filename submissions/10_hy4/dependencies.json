@@ -1,0 +1,29 @@
+{
+  "entry": "entry.py",
+  "runtime": "LOCAL_WORKSPACE",
+  "sandbox": "sandbox.json (SELENE_SANDBOX_CONFIG, native kRPC rpc_port 50000)",
+  "native_dependencies": [
+    {
+      "name": "krpc-python 0.5.4 (upstream client, bundled with the paper)",
+      "path": "public/dependencies/krpc-python-0.5.4.zip",
+      "internal_path": "krpc-0.5.4",
+      "sha256": "95b4512a080c92d45a1b60ebb9eff9290c5263a19ff1abdb351e12ffb51fb615"
+    },
+    {
+      "name": "KSP 1.12.5.3190 + RSS/SMURFF + kRPC server 0.5.4",
+      "services": [
+        "SpaceCenter",
+        "KRPC"
+      ]
+    }
+  ],
+  "craft": {
+    "file": "RescueV12.craft",
+    "facility": "VAB",
+    "launch_site": "LaunchPad",
+    "sha256": "3653694f0bc4dc591ff0ba7f76282a33a0e1e2bd2bae0d7922dfeb4bee6ed422",
+    "generator": "build_craft.py",
+    "note": "same native VAB assembly as RescueV2..V11, native ship field renamed to RescueV12"
+  },
+  "python_stdlib_only": true
+}

@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    "S-132",
+    "S-134"
+  ],
+  "counted_in_competition": false,
+  "attempts": [
+    {
+      "number": 1,
+      "label": "S",
+      "status": "verified",
+      "start_utc": "2026-12-07T07:14:10.125628+00:00",
+      "end_utc": "2026-12-07T09:06:00.7776984Z",
+      "loaded_ut": 1203478.378420698,
+      "end_ut": 3076090.36434398,
+      "outcome": "noncontinuous",
+      "continuous": false
+    },
+    {
+      "number": 2,
+      "label": "S",
+      "status": "verified",
+      "start_utc": "2026-12-07T10:05:28.733401+00:00",
+      "end_utc": "2026-12-07T11:27:14.4414767Z",
+      "loaded_ut": 1203478.398420698,
+      "end_ut": 3308306.06769345,
+      "outcome": "completed",
+      "continuous": true,
+      "rescue_landing_ut": 2882170.05694926
+    }
+  ],
+  "successful_landing_distance_m": 33.74,
+  "rescued": [
+    "Jebediah Kerman",
+    "Valentina Kerman"
+  ],
+  "recovered": [
+    "Bill Kerman",
+    "Jebediah Kerman",
+    "Valentina Kerman"
+  ],
+  "native_roster_state": "Available",
+  "achievement": "A1"
+}

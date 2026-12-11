@@ -1,0 +1,12 @@
+{
+  "runtime": "python3-stdlib",
+  "native_api": "kRPC 0.5.4",
+  "connection": {
+    "address": "127.0.0.1",
+    "rpc_port": 50000,
+    "stream_port": 50001
+  },
+  "bundled_package": "krpc",
+  "source_archive": "public/dependencies/krpc-python-0.5.4.zip",
+  "source_sha256": "95b4512a080c92d45a1b60ebb9eff9290c5263a19ff1abdb351e12ffb51fb615"
+}

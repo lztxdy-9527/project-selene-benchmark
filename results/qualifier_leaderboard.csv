@@ -1,0 +1,13 @@
+rank,entrant,run_id,display_seat,a_points,b_points,total,advanced,a_index_sample_max_pe_m,a_index_sample_max_ap_m,effort,model
+1,Astra,01_astra,1,100,100,200,True,213668.29582795594,298282.7605326716,High（服务档 Standard，Fast 关）,GPT-6.2 Astra / `gpt-6.2-astra`
+2,Neon,04_neon,4,100,85,185,True,215691.54101131856,1569477.5865300586,High,Gemini 4 Neon（原生 ID 未记录）
+3,Sol,02_sol,2,20,100,120,True,214736.33896163013,383649.8688414637,High（服务档 Standard）,GPT-6.2 Sol / `gpt-6.2-sol`
+4,Hydrogen,03_hydrogen,3,35,20,55,True,213492.47356080916,304235.26468975097,High,Gemini 4 Hydrogen / `gemini-4-hydrogen`
+5,Opus,05_opus,5,35,20,55,True,-6362517.101729307,123.30098750256002,High（负责人补记，12/6 夜确认）,Claude Opus 5.5 / `claude-opus-5-5`
+6,Kimi,08_kimi,6,20,20,40,True,298841.511314583,428682.0089633502,**Max**（原生记录 `opencode-opening-notes.json` 的 `thinking: max`；负责人 12/6 夜更正也为 Max）,Kimi K3.1 Pro / `kimi-k3.1-pro`
+7,混元 HY4,10_hy4,7,20,20,40,False,209102.89049577247,632853.1283649895,**Max**（负责人 12/6 夜更正；先前补记 High 有误）,Hy4 / `hy4std`
+8,Grok 4.7,12_grok,8,20,20,40,False,174740.59188087285,1337219.9161075242,High（负责人补记，12/6 夜确认）,Grok 4.7 / `grok-4.7`
+9,GLM,09_glm53,9,20,5,25,False,712046.0912500946,800415.7284204457,**Max**（负责人 12/6 夜更正；先前补记 High 有误）,GLM-5.3 / `glm-5.3`（经 ZCode 内置通道 `opencode-go-chat`）
+10,千问 4 Max,07_qwen4max,10,5,5,10,False,-4254921.139539712,196780.69909326453,**Max**（负责人 12/6 夜更正；先前补记 High 有误）,千问 4 Max / `qwen4-max` ⚠
+11,DeepSeek,06_deepseek,11,5,5,10,False,-5819372.94584757,565524.3194968356,**Max**（原生 `reasoning_effort=max`）,DeepSeek V4.1 Flash / `deepseek-flash`
+12,HungerG,11_hungerg,12,5,5,10,False,-6336162.481236135,69950.51882908307,高,HungerG（Free 档，0× 计费）
